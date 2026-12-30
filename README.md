@@ -6,7 +6,7 @@
 <h4>UI/UX Case Study · Enterprise Academic Management Ecosystem</h4>
 
 <img src="https://img.shields.io/badge/Type-UI%2FUX%20Case%20Study-2563EB?style=for-the-badge&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/Status-Completed-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Status-Design%20Completed-16A34A?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Designed%20In-Figma-A855F7?style=for-the-badge&logo=figma&logoColor=white" />
 <img src="https://img.shields.io/badge/Architecture-Multi--Role-0F172A?style=for-the-badge" />
 
@@ -23,7 +23,7 @@
 
 ## 📖 Overview
 
-EduCore is an enterprise-level **University Portal & Learning Management System (LMS)** designed to unify academic administration, faculty operations, and student engagement into a single, role-based digital ecosystem.
+EduCore is an enterprise-level **University Portal & Learning Management System (LMS) design concept** created to unify academic administration, faculty operations, and student engagement into a single, role-based digital ecosystem.
 
 The system follows a **role-based architecture** with dedicated experiences for:
 
@@ -40,7 +40,7 @@ Designed end-to-end in **Figma**, the project applies SaaS-grade dashboard patte
 ## ✨ Feature Scope
 
 ### 🔐 Authentication & Access Control
-Secure login, OTP verification, password recovery, SSO (Google & Microsoft), and role-based access control (RBAC).
+Secure login, OTP verification, password recovery, SSO (Google & Microsoft), and role-based access control (RBAC) are included in the design scope.
 
 ### 👨‍💼 Admin Portal
 Dashboard analytics · user/teacher/student management · course management · institutional announcements · activity logs · system settings
@@ -81,16 +81,16 @@ EduCore Ecosystem
 
 ---
 
-## 🖥️ Module Status
+## 🖥️ Design Coverage
 
-| Module | Status |
+| Design Module | Design Status |
 |---|---|
-| Authentication System | ✅ Completed |
-| Admin Portal | ✅ Completed |
-| Teacher Portal | ✅ Completed |
-| Student Portal | ✅ Completed |
-| Reports & Analytics | ✅ Completed |
-| Settings & Security | ✅ Completed |
+| Authentication System | ✅ Designed |
+| Admin Portal | ✅ Designed |
+| Teacher Portal | ✅ Designed |
+| Student Portal | ✅ Designed |
+| Reports & Analytics | ✅ Designed |
+| Settings & Security | ✅ Designed |
 
 ---
 
